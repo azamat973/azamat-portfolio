@@ -1,0 +1,242 @@
+
+> azamat-portfolio@0.2.3 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: A01 exactly fifteen language dictionaries
+ok 1 - A01 exactly fifteen language dictionaries
+  ---
+  duration_ms: 2.151811
+  type: 'test'
+  ...
+# Subtest: A02-kk translation schema and nonempty values
+ok 2 - A02-kk translation schema and nonempty values
+  ---
+  duration_ms: 0.345481
+  type: 'test'
+  ...
+# Subtest: A02-ru translation schema and nonempty values
+ok 3 - A02-ru translation schema and nonempty values
+  ---
+  duration_ms: 0.101891
+  type: 'test'
+  ...
+# Subtest: A02-en translation schema and nonempty values
+ok 4 - A02-en translation schema and nonempty values
+  ---
+  duration_ms: 0.078696
+  type: 'test'
+  ...
+# Subtest: A02-tr translation schema and nonempty values
+ok 5 - A02-tr translation schema and nonempty values
+  ---
+  duration_ms: 0.137333
+  type: 'test'
+  ...
+# Subtest: A02-de translation schema and nonempty values
+ok 6 - A02-de translation schema and nonempty values
+  ---
+  duration_ms: 0.068621
+  type: 'test'
+  ...
+# Subtest: A02-fr translation schema and nonempty values
+ok 7 - A02-fr translation schema and nonempty values
+  ---
+  duration_ms: 0.118565
+  type: 'test'
+  ...
+# Subtest: A02-es translation schema and nonempty values
+ok 8 - A02-es translation schema and nonempty values
+  ---
+  duration_ms: 0.167508
+  type: 'test'
+  ...
+# Subtest: A02-it translation schema and nonempty values
+ok 9 - A02-it translation schema and nonempty values
+  ---
+  duration_ms: 0.309046
+  type: 'test'
+  ...
+# Subtest: A02-pt translation schema and nonempty values
+ok 10 - A02-pt translation schema and nonempty values
+  ---
+  duration_ms: 0.285382
+  type: 'test'
+  ...
+# Subtest: A02-zh translation schema and nonempty values
+ok 11 - A02-zh translation schema and nonempty values
+  ---
+  duration_ms: 0.125245
+  type: 'test'
+  ...
+# Subtest: A02-ja translation schema and nonempty values
+ok 12 - A02-ja translation schema and nonempty values
+  ---
+  duration_ms: 0.063654
+  type: 'test'
+  ...
+# Subtest: A02-ko translation schema and nonempty values
+ok 13 - A02-ko translation schema and nonempty values
+  ---
+  duration_ms: 0.050585
+  type: 'test'
+  ...
+# Subtest: A02-ar translation schema and nonempty values
+ok 14 - A02-ar translation schema and nonempty values
+  ---
+  duration_ms: 0.045627
+  type: 'test'
+  ...
+# Subtest: A02-hi translation schema and nonempty values
+ok 15 - A02-hi translation schema and nonempty values
+  ---
+  duration_ms: 0.043785
+  type: 'test'
+  ...
+# Subtest: A02-uz translation schema and nonempty values
+ok 16 - A02-uz translation schema and nonempty values
+  ---
+  duration_ms: 0.041341
+  type: 'test'
+  ...
+# Subtest: A03 navigation targets are unique
+ok 17 - A03 navigation targets are unique
+  ---
+  duration_ms: 0.183902
+  type: 'test'
+  ...
+# Subtest: A04 metadata translations and language update present
+ok 18 - A04 metadata translations and language update present
+  ---
+  duration_ms: 0.148409
+  type: 'test'
+  ...
+# Subtest: A05 semantic navigation and focus markup
+ok 19 - A05 semantic navigation and focus markup
+  ---
+  duration_ms: 0.063053
+  type: 'test'
+  ...
+# Subtest: A06 CSS has mobile layout and reduced-motion override
+ok 20 - A06 CSS has mobile layout and reduced-motion override
+  ---
+  duration_ms: 0.131895
+  type: 'test'
+  ...
+# Subtest: A07 safe link guard and noreferrer
+ok 21 - A07 safe link guard and noreferrer
+  ---
+  duration_ms: 0.22312
+  type: 'test'
+  ...
+# Subtest: A08 storage is optional and validated
+ok 22 - A08 storage is optional and validated
+  ---
+  duration_ms: 0.072106
+  type: 'test'
+  ...
+# Subtest: A09 no form, remote script or third-party font reference in source
+ok 23 - A09 no form, remote script or third-party font reference in source
+  ---
+  duration_ms: 0.31741
+  type: 'test'
+  ...
+# Subtest: A10 project contains favicon and editable diagrams
+ok 24 - A10 project contains favicon and editable diagrams
+  ---
+  duration_ms: 0.124514
+  type: 'test'
+  ...
+# Subtest: A11 portrait and each local concept asset exist
+ok 25 - A11 portrait and each local concept asset exist
+  ---
+  duration_ms: 0.136492
+  type: 'test'
+  ...
+# Subtest: A12 social link names and schemes
+ok 26 - A12 social link names and schemes
+  ---
+  duration_ms: 0.130933
+  type: 'test'
+  ...
+# Subtest: A13 no private phone, address or CV in public files
+ok 27 - A13 no private phone, address or CV in public files
+  ---
+  duration_ms: 1.15628
+  type: 'test'
+  ...
+# Subtest: A14 confirmed school is available in all fifteen languages
+ok 28 - A14 confirmed school is available in all fifteen languages
+  ---
+  duration_ms: 0.159846
+  type: 'test'
+  ...
+# Subtest: A15 exactly three translated hobbies appear in the template
+ok 29 - A15 exactly three translated hobbies appear in the template
+  ---
+  duration_ms: 0.115981
+  type: 'test'
+  ...
+# Subtest: A16 no unsupported awards, activities or TikTok profile
+ok 30 - A16 no unsupported awards, activities or TikTok profile
+  ---
+  duration_ms: 0.20279
+  type: 'test'
+  ...
+# Subtest: A17 section labels localized and bound in template
+ok 31 - A17 section labels localized and bound in template
+  ---
+  duration_ms: 0.171303
+  type: 'test'
+  ...
+# Subtest: A18 all repositories link uses the HTTPS guard
+ok 32 - A18 all repositories link uses the HTTPS guard
+  ---
+  duration_ms: 0.066248
+  type: 'test'
+  ...
+# Subtest: A19 no unused projectUrl config
+ok 33 - A19 no unused projectUrl config
+  ---
+  duration_ms: 0.051596
+  type: 'test'
+  ...
+# Subtest: A20 primary language buttons and native selector
+ok 34 - A20 primary language buttons and native selector
+  ---
+  duration_ms: 0.199395
+  type: 'test'
+  ...
+# Subtest: A21 all languages have complete personal data and course counts
+ok 35 - A21 all languages have complete personal data and course counts
+  ---
+  duration_ms: 0.262328
+  type: 'test'
+  ...
+# Subtest: A22 Arabic direction and reset to LTR
+ok 36 - A22 Arabic direction and reset to LTR
+  ---
+  duration_ms: 0.111765
+  type: 'test'
+  ...
+# Subtest: A23 additional locales do not reuse English narrative
+ok 37 - A23 additional locales do not reuse English narrative
+  ---
+  duration_ms: 0.215228
+  type: 'test'
+  ...
+# Subtest: A24 language setter validates before changing preference
+ok 38 - A24 language setter validates before changing preference
+  ---
+  duration_ms: 0.113668
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 85.35803

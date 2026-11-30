@@ -1,0 +1,6 @@
+Public HTTPS URL: PENDING — deploy on InfinityFree
+Repository URL: PENDING — publish portfolio source (not the general GitHub profile)
+Final commit: PENDING — git rev-parse HEAD after final release
+Release tag: PENDING
+Login/test credentials: Not applicable (no login)
+Known limitations: 21 source checks pass; browser, participant, build and hosting checks pending. No separate awards or organized activities supplied. Social destinations need confirmation.

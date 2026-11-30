@@ -1,0 +1,12 @@
+# Iteration 2: developer portfolio redesign (2026-11-30)
+User requested dark developer design, supplied a portrait and CV, and supplied https://github.com/azamat973. Sources: profile README https://github.com/azamat973/azamat973/blob/main/README.md; FitSlot, counterparty-frontend, SaleScout-Mysolution, Project-CyberKorgau., Intro_to_ML_KBTU and Web-Dev repository files. The CV identifies third year, 2024–2028, current fall 2026 courses, and Instagram handle. Telegram and email are also in profile README. No verified TikTok URL was retrieved; do not invent it. Instagram and Telegram URLs are constructed from the supplied handles; actual external profile landing must be checked by the student. The supplied portrait is published locally by request; the original CV, street address and phone are excluded. Project artwork is original AI-assisted SVG UI concepts (illustrative, not real screenshots or measured data). The actual GitHub image assets located were a decorative SaleScout graphic and a notebook file-tree screenshot, not representative product screenshots. No remote visual asset dependencies. The 6 selected repository links were retrieved from GitHub; no claims that projects are deployed or all features independently verified. All site text in three languages; current courses not labeled completed. Public school name, hobbies and extracurriculars still require student input. No teacher feedback, live build or manual external link verification is claimed. Add this exchange and full response to the AI evidence record, keep first version ZIP as original output.
+
+## v2.1 — student-confirmed content
+The student supplied the school “Жетісай ауданы № 7 «Тұран» мектебі” and hobbies (drawing, gaming, playing football). All are translated in kk/ru/en. Added accessible decorative hobby icons. Removed prior achievement entries rather than assigning formal achievements without confirmation; no separate extracurricular activity or TikTok account was supplied. Empty sections remain hidden. This is a content refinement, not a teacher checkpoint or verified launch.
+
+## v2.2 review candidate
+See docs/09-agent-review.md for the three applied source corrections and remaining verification.
+
+
+## v2.3 extension
+The original three languages remain mandatory and primary; 12 more locales were added. See `10-internationalization.md` for FR-11, AC-18–20, design trade-offs, and updated source test evidence. Earlier records are historical.

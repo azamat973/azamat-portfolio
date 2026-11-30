@@ -1,0 +1,180 @@
+{
+  "name": "Azamat Alipbek",
+  "school": {
+    "kk": "Жетісай ауданы № 7 «Тұран» мектебі",
+    "ru": "Школа № 7 «Туран», Жетысайский район",
+    "en": "Turan School No. 7, Zhetisay District",
+    "tr": "Jetisay ilçesi, 7 No.lu Turan Okulu",
+    "de": "Turan-Schule Nr. 7, Bezirk Zhetisay",
+    "fr": "École Turan n° 7, district de Zhetisay",
+    "es": "Escuela Turan n.º 7, distrito de Zhetisay",
+    "it": "Scuola Turan n. 7, distretto di Zhetisay",
+    "pt": "Escola Turan n.º 7, distrito de Zhetisay",
+    "zh": "热特赛区第7号图兰学校",
+    "ja": "ジェティサイ地区 第7トゥラン学校",
+    "ko": "제티사이 지역 제7 투란 학교",
+    "ar": "مدرسة توران رقم 7، منطقة جيتيساي",
+    "hi": "झेतिसाय जिला, तुरान विद्यालय संख्या 7",
+    "uz": "Jetisay tumani, 7-sonli «Turan» maktabi"
+  },
+  "achievements": {
+    "kk": [],
+    "ru": [],
+    "en": [],
+    "tr": [],
+    "de": [],
+    "fr": [],
+    "es": [],
+    "it": [],
+    "pt": [],
+    "zh": [],
+    "ja": [],
+    "ko": [],
+    "ar": [],
+    "hi": [],
+    "uz": []
+  },
+  "activities": {
+    "kk": [],
+    "ru": [],
+    "en": [],
+    "tr": [],
+    "de": [],
+    "fr": [],
+    "es": [],
+    "it": [],
+    "pt": [],
+    "zh": [],
+    "ja": [],
+    "ko": [],
+    "ar": [],
+    "hi": [],
+    "uz": []
+  },
+  "contactUrl": "https://github.com/azamat973",
+  "socials": [
+    {
+      "name": "GitHub",
+      "handle": "@azamat973",
+      "url": "https://github.com/azamat973"
+    },
+    {
+      "name": "Instagram",
+      "handle": "@azamat.alipbek_",
+      "url": "https://www.instagram.com/azamat.alipbek_/"
+    },
+    {
+      "name": "Telegram",
+      "handle": "@azz",
+      "url": "https://t.me/azz"
+    },
+    {
+      "name": "Email",
+      "handle": "alipbekazamat412@gmail.com",
+      "url": "mailto:alipbekazamat412@gmail.com"
+    }
+  ],
+  "projects": [
+    {
+      "url": "https://github.com/azamat973/fit-slot-gym_KBTU",
+      "image": "assets/fitslot.svg"
+    },
+    {
+      "url": "https://github.com/azamat973/counterparty-frontend",
+      "image": "assets/fingraph.svg"
+    },
+    {
+      "url": "https://github.com/azamat973/SaleScout-Mysolution",
+      "image": "assets/salescout.svg"
+    },
+    {
+      "url": "https://github.com/azamat973/Project-CyberKorgau.",
+      "image": "assets/cyber.svg"
+    },
+    {
+      "url": "https://github.com/azamat973/Intro_to_ML_KBTU",
+      "image": "assets/ml.svg"
+    },
+    {
+      "url": "https://github.com/azamat973/Web-Dev",
+      "image": "assets/web.svg"
+    }
+  ],
+  "hobbies": {
+    "kk": [
+      "Сурет салу",
+      "Ойын ойнау",
+      "Футбол ойнау"
+    ],
+    "ru": [
+      "Рисование",
+      "Игры",
+      "Игра в футбол"
+    ],
+    "en": [
+      "Drawing",
+      "Gaming",
+      "Playing football"
+    ],
+    "tr": [
+      "Resim çizmek",
+      "Oyun oynamak",
+      "Futbol oynamak"
+    ],
+    "de": [
+      "Zeichnen",
+      "Videospiele",
+      "Fußball spielen"
+    ],
+    "fr": [
+      "Dessin",
+      "Jeux vidéo",
+      "Jouer au football"
+    ],
+    "es": [
+      "Dibujar",
+      "Videojuegos",
+      "Jugar al fútbol"
+    ],
+    "it": [
+      "Disegno",
+      "Videogiochi",
+      "Giocare a calcio"
+    ],
+    "pt": [
+      "Desenhar",
+      "Jogos eletrônicos",
+      "Jogar futebol"
+    ],
+    "zh": [
+      "绘画",
+      "玩游戏",
+      "踢足球"
+    ],
+    "ja": [
+      "絵を描くこと",
+      "ゲーム",
+      "サッカーをすること"
+    ],
+    "ko": [
+      "그림 그리기",
+      "게임하기",
+      "축구하기"
+    ],
+    "ar": [
+      "الرسم",
+      "ألعاب الفيديو",
+      "لعب كرة القدم"
+    ],
+    "hi": [
+      "चित्र बनाना",
+      "गेम खेलना",
+      "फुटबॉल खेलना"
+    ],
+    "uz": [
+      "Rasm chizish",
+      "O‘yin o‘ynash",
+      "Futbol o‘ynash"
+    ]
+  }
+}
