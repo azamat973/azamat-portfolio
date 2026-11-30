@@ -1,0 +1,11 @@
+sequenceDiagram
+  actor Visitor
+  participant App as Angular AppComponent
+  participant Data as Translation JSON
+  participant Storage as localStorage
+  participant Doc as Document metadata
+  Visitor->>App: Select RU / KK / EN
+  App->>Data: Read selected language dictionary
+  App->>Doc: Set lang, title, description
+  App->>Storage: Save language (best effort)
+  App-->>Visitor: Render translated content at current section

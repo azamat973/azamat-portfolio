@@ -1,0 +1,443 @@
+{
+  "kk": {
+    "title": "Азамат Алипбек | Junior frontend әзірлеуші",
+    "description": "KBTU ақпараттық жүйелер студентінің оқу және бағдарламалау портфолиосы.",
+    "name": "Азамат Алипбек",
+    "skip": "Негізгі мазмұнға өту",
+    "language": "Сайт тілі",
+    "navLabel": "Негізгі навигация",
+    "nav": [
+      "Жобалар",
+      "Білім",
+      "Оқу",
+      "Қызығушылық",
+      "Мақсат",
+      "Байланыс"
+    ],
+    "eyebrow": "ПОРТФОЛИО / 2026",
+    "headline": [
+      "Идеядан",
+      "кодқа.",
+      "Нәтижеге."
+    ],
+    "intro": "КБТУ-дың 3-курс студентімін. Веб-интерфейстер жасап, деректермен жұмыс істеймін және full-stack әзірлеу бағытын меңгеріп жүрмін.",
+    "work": "Жобаларды қарау",
+    "about": "Мен туралы",
+    "graphic": "Алматы, Қазақстан",
+    "graphicAlt": "Азаматтың өзі ұсынған портреті",
+    "education": "Білім",
+    "university": "Қазақстан-Британ техникалық университеті",
+    "major": "Ақпараттық жүйелер",
+    "uniDetail": "2024–2028 · 3-курс · Ақпараттық технологиялар және инженерия мектебі.",
+    "schoolLabel": "Орта мектеп",
+    "learning": "Оқу портфолиосы",
+    "learningIntro": "Оқу барысында қарастырған негізгі бағыттарым.",
+    "subjects": [
+      [
+        "Алгоритмдер және деректер құрылымы",
+        "Іздеу, сұрыптау, графтар және есептерді шешу."
+      ],
+      [
+        "Деректер базасы",
+        "SQL, реляциялық модельдер және деректерді ұйымдастыру."
+      ],
+      [
+        "Web development",
+        "Angular, TypeScript және Django негіздері."
+      ],
+      [
+        "Машиналық оқыту негіздері",
+        "Python, ықтималдық және деректерді талдау."
+      ],
+      [
+        "Бағдарламалық инженерия",
+        "Талаптар, UML, тестілеу және жобалық жұмыс."
+      ],
+      [
+        "Компьютерлік желілер",
+        "IP, VLAN және желілік конфигурация негіздері."
+      ]
+    ],
+    "skills": "Құралдар мен технологиялар",
+    "projects": "Таңдаулы жобалар",
+    "projectIntro": "GitHub-та жарияланған оқу және практикалық жобалар.",
+    "projectItems": [
+      [
+        "FitSlot",
+        "Командалық жоба",
+        "Жаттықтырушыға жазылу, төлем және брондау ережелері бар full-stack жүйе.",
+        "Angular · Django REST · SQLite"
+      ],
+      [
+        "FinGraph",
+        "Практикалық тапсырма",
+        "Контрагенттер кестесі, транзакция графиктері және байланыстарды талдау интерфейсі.",
+        "React · Python · SQLite"
+      ],
+      [
+        "SaleScout",
+        "Тағылымдама тапсырмасы",
+        "Тауар бағасын бәсекелестерге қарай есептеуге арналған шағын веб-қосымша.",
+        "React · TypeScript · Node.js"
+      ],
+      [
+        "CyberKorgau",
+        "Оқу жобасы",
+        "Киберқауіпсіздікке арналған қызметтер, курстар және профиль бөлімдері бар веб-сайт.",
+        "Angular · TypeScript"
+      ],
+      [
+        "Machine Learning",
+        "Оқу портфолиосы",
+        "Машиналық оқыту және деректер талдауы бойынша Jupyter жұмыстары.",
+        "Python · Jupyter"
+      ],
+      [
+        "Web Development",
+        "Зертханалық жұмыстар",
+        "Веб-әзірлеу бойынша практикалық тапсырмалар және Django зертханалары.",
+        "HTML · CSS · JavaScript · Django"
+      ]
+    ],
+    "projectLink": "Жоба репозиторийі",
+    "interests": "Қызығушылықтар",
+    "interestIntro": "Веб-әзірлеу, машиналық оқыту, киберқауіпсіздік және цифрлық өнімдер.",
+    "achievementsLabel": "Жетістіктер",
+    "activitiesLabel": "Оқудан тыс белсенділік",
+    "future": "Болашақ мақсаттар",
+    "futureIntro": "Frontend бойынша тәжірибе жинап, full-stack әзірлеуші болғым келеді.",
+    "steps": [
+      "Frontend тағылымдамасына қатысу",
+      "Full-stack веб-қосымшалар құрастыру",
+      "Машиналық оқыту және киберқауіпсіздікті меңгеру"
+    ],
+    "contact": "Байланыс",
+    "contactIntro": "Кәсіби және оқу жобалары бойынша байланыс.",
+    "contactAction": "Кәсіби профильді ашу",
+    "contactUnavailable": "Қазір ашық байланыс арнасы көрсетілмеген.",
+    "privacyLabel": "Құпиялық",
+    "privacy": "Бұл сайтта жеке телефон, мекенжай, бағалар және құпия құжаттар жарияланбайды. Сайт тек таңдалған тілді браузерде сақтайды. Сыртқы сервистердің өз құпиялық ережелері бар. Портрет пен байланыс арналары иесінің өтініші бойынша қосылды.",
+    "top": "Жоғарыға",
+    "footer": "Оқу және жеке даму портфолиосы.",
+    "role": "Junior frontend әзірлеуші",
+    "socialTitle": "Желіде байланысайық",
+    "allProjects": "Барлық репозиторийлер",
+    "preview": "Интерфейс концепті",
+    "stack": "Технологиялық стек",
+    "now": "Қазір оқып жүрген пәндер",
+    "status": "Тағылымдамаға ашықпын",
+    "profileLabel": "Жеке профиль",
+    "emailLabel": "Электрондық пошта",
+    "current": [
+      "Машиналық оқытуға кіріспе",
+      "Бағдарламалық инженерия",
+      "Киберқауіпсіздік негіздері",
+      "Ақпараттық жүйелер негіздері",
+      "Ақпараттық жүйелерге арналған бизнес негіздері"
+    ],
+    "hobbiesLabel": "Хобби",
+    "sectionLabels": [
+      "// СТЕК",
+      "01 / ЖОБАЛАР",
+      "02 / БІЛІМ",
+      "03 / ОҚУ",
+      "04 / ӨЗІМ ТУРАЛЫ",
+      "05 / МАҚСАТ",
+      "06 / БАЙЛАНЫС"
+    ]
+  },
+  "ru": {
+    "title": "Азамат Алипбек | Junior frontend-разработчик",
+    "description": "Учебное портфолио студента информационных систем КБТУ.",
+    "name": "Азамат Алипбек",
+    "skip": "Перейти к основному содержанию",
+    "language": "Язык сайта",
+    "navLabel": "Основная навигация",
+    "nav": [
+      "Проекты",
+      "Образование",
+      "Учёба",
+      "Интересы",
+      "Цели",
+      "Контакты"
+    ],
+    "eyebrow": "ПОРТФОЛИО / 2026",
+    "headline": [
+      "От идеи",
+      "к коду.",
+      "К результату."
+    ],
+    "intro": "Я студент 3-го курса КБТУ. Создаю веб-интерфейсы, работаю с данными и изучаю full-stack разработку.",
+    "work": "Смотреть проекты",
+    "about": "Обо мне",
+    "graphic": "Алматы, Казахстан",
+    "graphicAlt": "Портрет, предоставленный Азаматом",
+    "education": "Образование",
+    "university": "Казахстанско-Британский технический университет",
+    "major": "Информационные системы",
+    "uniDetail": "2024–2028 · 3 курс · Школа информационных технологий и инженерии.",
+    "schoolLabel": "Средняя школа",
+    "learning": "Учебное портфолио",
+    "learningIntro": "Основные направления, которые я изучаю.",
+    "subjects": [
+      [
+        "Алгоритмы и структуры данных",
+        "Поиск, сортировка, графы и решение задач."
+      ],
+      [
+        "Базы данных",
+        "SQL, реляционные модели и организация данных."
+      ],
+      [
+        "Веб-разработка",
+        "Основы Angular, TypeScript и Django."
+      ],
+      [
+        "Основы машинного обучения",
+        "Python, вероятность и анализ данных."
+      ],
+      [
+        "Программная инженерия",
+        "Требования, UML, тестирование и проектная работа."
+      ],
+      [
+        "Компьютерные сети",
+        "Основы IP, VLAN и настройки сетей."
+      ]
+    ],
+    "skills": "Инструменты и технологии",
+    "projects": "Избранные проекты",
+    "projectIntro": "Учебные и практические проекты, опубликованные на GitHub.",
+    "projectItems": [
+      [
+        "FitSlot",
+        "Командный проект",
+        "Full-stack система записи к тренеру, оплаты и правил бронирования.",
+        "Angular · Django REST · SQLite"
+      ],
+      [
+        "FinGraph",
+        "Практическое задание",
+        "Интерфейс анализа контрагентов: таблица, графики транзакций и связи.",
+        "React · Python · SQLite"
+      ],
+      [
+        "SaleScout",
+        "Задание для стажировки",
+        "Мини-приложение расчёта цен товаров с учётом предложений конкурентов.",
+        "React · TypeScript · Node.js"
+      ],
+      [
+        "CyberKorgau",
+        "Учебный проект",
+        "Сайт о кибербезопасности с разделами услуг, курсов и профиля.",
+        "Angular · TypeScript"
+      ],
+      [
+        "Machine Learning",
+        "Учебное портфолио",
+        "Работы в Jupyter по машинному обучению и анализу данных.",
+        "Python · Jupyter"
+      ],
+      [
+        "Web Development",
+        "Лабораторные работы",
+        "Практика веб-разработки и лабораторные работы на Django.",
+        "HTML · CSS · JavaScript · Django"
+      ]
+    ],
+    "projectLink": "Репозиторий проекта",
+    "interests": "Интересы",
+    "interestIntro": "Веб-разработка, машинное обучение, кибербезопасность и цифровые продукты.",
+    "achievementsLabel": "Достижения",
+    "activitiesLabel": "Внеучебная деятельность",
+    "future": "Будущие цели",
+    "futureIntro": "Хочу получить опыт во frontend и стать full-stack разработчиком.",
+    "steps": [
+      "Получить опыт на frontend-стажировке",
+      "Создавать full-stack веб-приложения",
+      "Изучать машинное обучение и кибербезопасность"
+    ],
+    "contact": "Контакты",
+    "contactIntro": "Связь по профессиональным и учебным проектам.",
+    "contactAction": "Открыть профессиональный профиль",
+    "contactUnavailable": "Открытый канал связи пока не указан.",
+    "privacyLabel": "Конфиденциальность",
+    "privacy": "На сайте не публикуются личный телефон, адрес, оценки и конфиденциальные документы. Сайт сохраняет в браузере только выбранный язык. Внешние сервисы имеют собственные правила конфиденциальности. Портрет и каналы связи добавлены по запросу владельца.",
+    "top": "Наверх",
+    "footer": "Портфолио обучения и личного развития.",
+    "role": "Junior frontend-разработчик",
+    "socialTitle": "Давайте на связи",
+    "allProjects": "Все репозитории",
+    "preview": "Концепт интерфейса",
+    "stack": "Технологический стек",
+    "now": "Текущие дисциплины",
+    "status": "Открыт к стажировке",
+    "profileLabel": "Личный профиль",
+    "emailLabel": "Электронная почта",
+    "current": [
+      "Введение в машинное обучение",
+      "Программная инженерия",
+      "Основы кибербезопасности",
+      "Основы информационных систем",
+      "Основы бизнеса для информационных систем"
+    ],
+    "hobbiesLabel": "Хобби",
+    "sectionLabels": [
+      "// СТЕК",
+      "01 / ПРОЕКТЫ",
+      "02 / ОБРАЗОВАНИЕ",
+      "03 / УЧЁБА",
+      "04 / ОБО МНЕ",
+      "05 / ЦЕЛИ",
+      "06 / КОНТАКТЫ"
+    ]
+  },
+  "en": {
+    "title": "Azamat Alipbek | Junior Frontend Developer",
+    "description": "Learning and software portfolio of a KBTU Information Systems student.",
+    "name": "Azamat Alipbek",
+    "skip": "Skip to main content",
+    "language": "Website language",
+    "navLabel": "Main navigation",
+    "nav": [
+      "Projects",
+      "Education",
+      "Learning",
+      "Interests",
+      "Future",
+      "Contact"
+    ],
+    "eyebrow": "PORTFOLIO / 2026",
+    "headline": [
+      "From ideas",
+      "to code.",
+      "To impact."
+    ],
+    "intro": "I am a third-year Information Systems student at KBTU. I build web interfaces, work with data and explore full-stack development.",
+    "work": "Explore projects",
+    "about": "About me",
+    "graphic": "Almaty, Kazakhstan",
+    "graphicAlt": "Portrait supplied by Azamat",
+    "education": "Education",
+    "university": "Kazakh-British Technical University",
+    "major": "Information Systems",
+    "uniDetail": "2024–2028 · Year 3 · School of Information Technology and Engineering.",
+    "schoolLabel": "High school",
+    "learning": "Learning portfolio",
+    "learningIntro": "Key areas I have explored in my coursework.",
+    "subjects": [
+      [
+        "Algorithms & data structures",
+        "Searching, sorting, graphs and problem solving."
+      ],
+      [
+        "Databases",
+        "SQL, relational models and data organization."
+      ],
+      [
+        "Web development",
+        "Foundations of Angular, TypeScript and Django."
+      ],
+      [
+        "Machine learning foundations",
+        "Python, probability and data analysis."
+      ],
+      [
+        "Software engineering",
+        "Requirements, UML, testing and project work."
+      ],
+      [
+        "Computer networks",
+        "IP, VLAN and network configuration foundations."
+      ]
+    ],
+    "skills": "Tools and technologies",
+    "projects": "Selected projects",
+    "projectIntro": "Learning and practical projects published on GitHub.",
+    "projectItems": [
+      [
+        "FitSlot",
+        "Team project",
+        "Full-stack gym booking system with trainer scheduling, payment and booking rules.",
+        "Angular · Django REST · SQLite"
+      ],
+      [
+        "FinGraph",
+        "Practical task",
+        "Counterparty analytics interface with tables, transaction charts and network relationships.",
+        "React · Python · SQLite"
+      ],
+      [
+        "SaleScout",
+        "Internship task",
+        "A mini web application for calculating product prices against competitors.",
+        "React · TypeScript · Node.js"
+      ],
+      [
+        "CyberKorgau",
+        "Course project",
+        "Cybersecurity website with services, courses and profile sections.",
+        "Angular · TypeScript"
+      ],
+      [
+        "Machine Learning",
+        "Learning portfolio",
+        "Jupyter coursework in machine learning and data analysis.",
+        "Python · Jupyter"
+      ],
+      [
+        "Web Development",
+        "Lab work",
+        "Web development practice and Django laboratory exercises.",
+        "HTML · CSS · JavaScript · Django"
+      ]
+    ],
+    "projectLink": "Project repository",
+    "interests": "Interests",
+    "interestIntro": "Web development, machine learning, cybersecurity and digital products.",
+    "achievementsLabel": "Achievements",
+    "activitiesLabel": "Extracurricular activities",
+    "future": "Future plans",
+    "futureIntro": "I want to gain frontend experience and grow into a full-stack developer.",
+    "steps": [
+      "Gain frontend internship experience",
+      "Build full-stack web applications",
+      "Study machine learning and cybersecurity"
+    ],
+    "contact": "Contact",
+    "contactIntro": "Connect about professional and learning projects.",
+    "contactAction": "Open professional profile",
+    "contactUnavailable": "A public contact channel is not listed yet.",
+    "privacyLabel": "Privacy",
+    "privacy": "This site does not publish personal phone numbers, home addresses, grades or confidential documents. It stores only the selected language in the browser. External services have their own privacy policies. The portrait and contact channels were added at the owner’s request.",
+    "top": "Back to top",
+    "footer": "A portfolio of learning and personal growth.",
+    "role": "Junior Frontend Developer",
+    "socialTitle": "Let’s connect",
+    "allProjects": "All repositories",
+    "preview": "Interface concept",
+    "stack": "Technology stack",
+    "now": "Current coursework",
+    "status": "Open to internships",
+    "profileLabel": "Personal profile",
+    "emailLabel": "Email",
+    "current": [
+      "Introduction to Machine Learning",
+      "Software Engineering",
+      "Cybersecurity Fundamentals",
+      "Basics of Information Systems",
+      "Fundamentals of Business for Information Systems"
+    ],
+    "hobbiesLabel": "Hobbies",
+    "sectionLabels": [
+      "// STACK",
+      "01 / WORK",
+      "02 / EDU",
+      "03 / STUDY",
+      "04 / ABOUT",
+      "05 / NEXT",
+      "06 / CONTACT"
+    ]
+  }
+}
