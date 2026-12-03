@@ -39,10 +39,3 @@ Reuse: Angular (MIT), RxJS (Apache-2.0), tslib (0BSD), Zone.js (MIT), TypeScript
 
 ## Iteration 2 update
 Dark developer visual system; hero portrait inside a code-window panel; stack chips and six responsive project cards before Education and Learning; social links in hero/contact; external HTTPS URLs and restricted mailto links. The sitemap still uses anchors and the same translation mechanism. Local SVG concepts and WebP portrait replace the previous abstract hero. See 08-redesign.md.
-
-## Final candidate ordering
-Home → technology stack → Projects → Education → Learning → Interests → Future → Contact. One page with anchor IDs; the portfolio is not a routed multi-page application.
-
-
-## v2.3 extension
-The original three languages remain mandatory and primary; 12 more locales were added. See `10-internationalization.md` for FR-11, AC-18–20, design trade-offs, and updated source test evidence. Earlier records are historical.

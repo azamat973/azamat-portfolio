@@ -4,9 +4,5 @@ User requested dark developer design, supplied a portrait and CV, and supplied h
 ## v2.1 — student-confirmed content
 The student supplied the school “Жетісай ауданы № 7 «Тұран» мектебі” and hobbies (drawing, gaming, playing football). All are translated in kk/ru/en. Added accessible decorative hobby icons. Removed prior achievement entries rather than assigning formal achievements without confirmation; no separate extracurricular activity or TikTok account was supplied. Empty sections remain hidden. This is a content refinement, not a teacher checkpoint or verified launch.
 
-## v2.2 review candidate
-See docs/09-agent-review.md for the three applied source corrections and remaining verification.
-
-
-## v2.3 extension
-The original three languages remain mandatory and primary; 12 more locales were added. See `10-internationalization.md` for FR-11, AC-18–20, design trade-offs, and updated source test evidence. Earlier records are historical.
+## v3 — 3D / motion redesign (2026-12-03)
+Added three (hero WebGL scene, custom shader), gsap (ScrollTrigger) and lenis (smooth scroll). All three are code-split into one lazy chunk (`fx`); initial bundle stays ~208 kB. The site works without JS/WebGL (CSS orb fallback), respects prefers-reduced-motion (static 3D frame, no Lenis/GSAP/cursor), pauses rendering off-screen and on hidden tabs, caps DPR, and uses lighter geometry on touch devices. Not verified in a real browser by the AI: check on desktop/mobile before submission.

@@ -35,10 +35,3 @@ Manual participant: pending. Browser tests: pending. Deployment tests: pending. 
 Iteration 2: 15 source/data checks pass; see automated-test-output.txt. Test every selected project link and contact link independently, verify portrait loads, and TikTok omitted as student confirmed no account.
 
 Version 0.2.1: A14–A16 added to check school, hobbies and omission of unsupported entries. See updated automated-test-output.txt; no new browser or hosted results claimed.
-
-## Candidate v2.2 (2026-11-30)
-Fresh npm test: 21/21 passed, 0 failed. A17–A19 cover localized index labels, guard usage and unused configuration. Build remains blocked by npm registry DNS (EAI_AGAIN) in document creation environment. No runtime/browser/hosted results asserted.
-
-
-## v2.3 extension
-The original three languages remain mandatory and primary; 12 more locales were added. See `10-internationalization.md` for FR-11, AC-18–20, design trade-offs, and updated source test evidence. Earlier records are historical.

@@ -1,0 +1,266 @@
+
+> azamat-portfolio@3.2.0 test
+> node --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: A01 all 15 language dictionaries
+ok 1 - A01 all 15 language dictionaries
+  ---
+  duration_ms: 1.221016
+  type: 'test'
+  ...
+# Subtest: A02-kk translation schema and nonempty values
+ok 2 - A02-kk translation schema and nonempty values
+  ---
+  duration_ms: 1.207786
+  type: 'test'
+  ...
+# Subtest: A02-ru translation schema and nonempty values
+ok 3 - A02-ru translation schema and nonempty values
+  ---
+  duration_ms: 0.109432
+  type: 'test'
+  ...
+# Subtest: A02-en translation schema and nonempty values
+ok 4 - A02-en translation schema and nonempty values
+  ---
+  duration_ms: 0.079628
+  type: 'test'
+  ...
+# Subtest: A02-tr translation schema and nonempty values
+ok 5 - A02-tr translation schema and nonempty values
+  ---
+  duration_ms: 0.173797
+  type: 'test'
+  ...
+# Subtest: A02-de translation schema and nonempty values
+ok 6 - A02-de translation schema and nonempty values
+  ---
+  duration_ms: 0.134629
+  type: 'test'
+  ...
+# Subtest: A02-fr translation schema and nonempty values
+ok 7 - A02-fr translation schema and nonempty values
+  ---
+  duration_ms: 0.137664
+  type: 'test'
+  ...
+# Subtest: A02-es translation schema and nonempty values
+ok 8 - A02-es translation schema and nonempty values
+  ---
+  duration_ms: 0.072817
+  type: 'test'
+  ...
+# Subtest: A02-it translation schema and nonempty values
+ok 9 - A02-it translation schema and nonempty values
+  ---
+  duration_ms: 0.265994
+  type: 'test'
+  ...
+# Subtest: A02-pt translation schema and nonempty values
+ok 10 - A02-pt translation schema and nonempty values
+  ---
+  duration_ms: 0.501542
+  type: 'test'
+  ...
+# Subtest: A02-zh translation schema and nonempty values
+ok 11 - A02-zh translation schema and nonempty values
+  ---
+  duration_ms: 0.139607
+  type: 'test'
+  ...
+# Subtest: A02-ja translation schema and nonempty values
+ok 12 - A02-ja translation schema and nonempty values
+  ---
+  duration_ms: 0.105486
+  type: 'test'
+  ...
+# Subtest: A02-ko translation schema and nonempty values
+ok 13 - A02-ko translation schema and nonempty values
+  ---
+  duration_ms: 0.052798
+  type: 'test'
+  ...
+# Subtest: A02-ar translation schema and nonempty values
+ok 14 - A02-ar translation schema and nonempty values
+  ---
+  duration_ms: 0.043975
+  type: 'test'
+  ...
+# Subtest: A02-hi translation schema and nonempty values
+ok 15 - A02-hi translation schema and nonempty values
+  ---
+  duration_ms: 0.042833
+  type: 'test'
+  ...
+# Subtest: A02-uz translation schema and nonempty values
+ok 16 - A02-uz translation schema and nonempty values
+  ---
+  duration_ms: 0.042994
+  type: 'test'
+  ...
+# Subtest: A03 navigation targets are unique
+ok 17 - A03 navigation targets are unique
+  ---
+  duration_ms: 0.150232
+  type: 'test'
+  ...
+# Subtest: A04 metadata translations and language update present
+ok 18 - A04 metadata translations and language update present
+  ---
+  duration_ms: 0.144854
+  type: 'test'
+  ...
+# Subtest: A05 semantic navigation and focus markup
+ok 19 - A05 semantic navigation and focus markup
+  ---
+  duration_ms: 0.061671
+  type: 'test'
+  ...
+# Subtest: A06 CSS has mobile layout and reduced-motion override
+ok 20 - A06 CSS has mobile layout and reduced-motion override
+  ---
+  duration_ms: 0.121079
+  type: 'test'
+  ...
+# Subtest: A07 safe link guard and noreferrer
+ok 21 - A07 safe link guard and noreferrer
+  ---
+  duration_ms: 0.266034
+  type: 'test'
+  ...
+# Subtest: A08 storage is optional and validated
+ok 22 - A08 storage is optional and validated
+  ---
+  duration_ms: 0.078316
+  type: 'test'
+  ...
+# Subtest: A09 no form, remote script or third-party font reference in source
+ok 23 - A09 no form, remote script or third-party font reference in source
+  ---
+  duration_ms: 0.241377
+  type: 'test'
+  ...
+# Subtest: A10 project contains favicon and editable diagrams
+ok 24 - A10 project contains favicon and editable diagrams
+  ---
+  duration_ms: 0.117104
+  type: 'test'
+  ...
+# Subtest: A11 portrait and each local concept asset exist
+ok 25 - A11 portrait and each local concept asset exist
+  ---
+  duration_ms: 0.125075
+  type: 'test'
+  ...
+# Subtest: A12 social link names and schemes
+ok 26 - A12 social link names and schemes
+  ---
+  duration_ms: 0.136322
+  type: 'test'
+  ...
+# Subtest: A13 no private phone, address or CV in public files
+ok 27 - A13 no private phone, address or CV in public files
+  ---
+  duration_ms: 1.749757
+  type: 'test'
+  ...
+# Subtest: A14 confirmed school is available in all 15 languages
+ok 28 - A14 confirmed school is available in all 15 languages
+  ---
+  duration_ms: 0.123973
+  type: 'test'
+  ...
+# Subtest: A15 exactly three translated hobbies appear in the template
+ok 29 - A15 exactly three translated hobbies appear in the template
+  ---
+  duration_ms: 0.221558
+  type: 'test'
+  ...
+# Subtest: A16 no unsupported awards, activities or TikTok profile
+ok 30 - A16 no unsupported awards, activities or TikTok profile
+  ---
+  duration_ms: 0.214056
+  type: 'test'
+  ...
+# Subtest: I01 primary buttons and native selector are wired to setLanguage
+ok 31 - I01 primary buttons and native selector are wired to setLanguage
+  ---
+  duration_ms: 0.827764
+  type: 'test'
+  ...
+# Subtest: I02 native names exist for every dictionary
+ok 32 - I02 native names exist for every dictionary
+  ---
+  duration_ms: 0.373342
+  type: 'test'
+  ...
+# Subtest: I03 validates language and updates document direction and metadata
+ok 33 - I03 validates language and updates document direction and metadata
+  ---
+  duration_ms: 0.154418
+  type: 'test'
+  ...
+# Subtest: I04 translated section labels are rendered
+ok 34 - I04 translated section labels are rendered
+  ---
+  duration_ms: 0.180266
+  type: 'test'
+  ...
+# Subtest: I05 stable Angular project nodes preserve attached motion effects during translation
+ok 35 - I05 stable Angular project nodes preserve attached motion effects during translation
+  ---
+  duration_ms: 0.102251
+  type: 'test'
+  ...
+# Subtest: I06 all-repositories link uses the existing safe URL guard
+ok 36 - I06 all-repositories link uses the existing safe URL guard
+  ---
+  duration_ms: 0.110724
+  type: 'test'
+  ...
+# Subtest: F01 motion button reflects state and respects reduced motion
+ok 37 - F01 motion button reflects state and respects reduced motion
+  ---
+  duration_ms: 0.861934
+  type: 'test'
+  ...
+# Subtest: F02 saves preference, disposes FX, and guards late imports
+ok 38 - F02 saves preference, disposes FX, and guards late imports
+  ---
+  duration_ms: 0.147478
+  type: 'test'
+  ...
+# Subtest: F03 disables CSS effects and restores a visible native pointer
+ok 39 - F03 disables CSS effects and restores a visible native pointer
+  ---
+  duration_ms: 0.333343
+  type: 'test'
+  ...
+# Subtest: F04 cleans up animation listeners, scroll state, and WebGL resources
+ok 40 - F04 cleans up animation listeners, scroll state, and WebGL resources
+  ---
+  duration_ms: 0.332772
+  type: 'test'
+  ...
+# Subtest: F05 hero keeps static fallback and suspends hidden rendering
+ok 41 - F05 hero keeps static fallback and suspends hidden rendering
+  ---
+  duration_ms: 0.160257
+  type: 'test'
+  ...
+# Subtest: F06 orbiting crystals use existing Three.js and follow frame updates
+ok 42 - F06 orbiting crystals use existing Three.js and follow frame updates
+  ---
+  duration_ms: 0.16214
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 75.864761

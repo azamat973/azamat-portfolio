@@ -1,6 +1,6 @@
 {
   "name": "azamat-portfolio",
-  "version": "0.2.3",
+  "version": "3.2.0",
   "private": true,
   "scripts": {
     "start": "ng serve",
@@ -12,7 +12,11 @@
     "@angular/compiler": "19.2.0",
     "@angular/core": "19.2.0",
     "@angular/platform-browser": "19.2.0",
+    "@types/three": "^0.169.0",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.18",
     "rxjs": "~7.8.1",
+    "three": "^0.169.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
   },

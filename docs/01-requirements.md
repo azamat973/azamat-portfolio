@@ -45,7 +45,3 @@ Iteration 1 (Nov 30–Dec 2, proposed): approve scope and content (P0), design d
 | 3 Prototype | Local screenshot/repository | Pending |
 | 4 Quality | Test results, review | Pending |
 | 5 Launch | HTTPS, release, demo | Pending |
-
-
-## v2.3 extension
-The original three languages remain mandatory and primary; 12 more locales were added. See `10-internationalization.md` for FR-11, AC-18–20, design trade-offs, and updated source test evidence. Earlier records are historical.

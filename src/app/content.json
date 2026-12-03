@@ -144,7 +144,11 @@
       "04 / ӨЗІМ ТУРАЛЫ",
       "05 / МАҚСАТ",
       "06 / БАЙЛАНЫС"
-    ]
+    ],
+    "ui": {
+      "motion": "Қозғалыс әсерлері",
+      "allLanguages": "Барлық тілдер"
+    }
   },
   "ru": {
     "title": "Азамат Алипбек | Junior frontend-разработчик",
@@ -291,7 +295,11 @@
       "04 / ОБО МНЕ",
       "05 / ЦЕЛИ",
       "06 / КОНТАКТЫ"
-    ]
+    ],
+    "ui": {
+      "motion": "Эффекты движения",
+      "allLanguages": "Все языки"
+    }
   },
   "en": {
     "title": "Azamat Alipbek | Junior Frontend Developer",
@@ -438,7 +446,11 @@
       "04 / ABOUT",
       "05 / NEXT",
       "06 / CONTACT"
-    ]
+    ],
+    "ui": {
+      "motion": "Motion effects",
+      "allLanguages": "All languages"
+    }
   },
   "tr": {
     "title": "Azamat Alipbek | Junior Frontend Geliştirici",
@@ -585,7 +597,11 @@
       "04 / İlgi alanları",
       "05 / Gelecek planları",
       "06 / İletişim"
-    ]
+    ],
+    "ui": {
+      "motion": "Hareket efektleri",
+      "allLanguages": "Tüm diller"
+    }
   },
   "de": {
     "title": "Azamat Alipbek | Junior-Frontend-Entwickler",
@@ -732,7 +748,11 @@
       "04 / Interessen",
       "05 / Zukunftspläne",
       "06 / Kontakt"
-    ]
+    ],
+    "ui": {
+      "motion": "Bewegungseffekte",
+      "allLanguages": "Alle Sprachen"
+    }
   },
   "fr": {
     "title": "Azamat Alipbek | Développeur frontend junior",
@@ -879,7 +899,11 @@
       "04 / Centres d’intérêt",
       "05 / Projets d’avenir",
       "06 / Contact"
-    ]
+    ],
+    "ui": {
+      "motion": "Effets de mouvement",
+      "allLanguages": "Toutes les langues"
+    }
   },
   "es": {
     "title": "Azamat Alipbek | Desarrollador frontend junior",
@@ -1026,7 +1050,11 @@
       "04 / Intereses",
       "05 / Planes futuros",
       "06 / Contacto"
-    ]
+    ],
+    "ui": {
+      "motion": "Efectos de movimiento",
+      "allLanguages": "Todos los idiomas"
+    }
   },
   "it": {
     "title": "Azamat Alipbek | Sviluppatore frontend junior",
@@ -1173,7 +1201,11 @@
       "04 / Interessi",
       "05 / Piani futuri",
       "06 / Contatti"
-    ]
+    ],
+    "ui": {
+      "motion": "Effetti di movimento",
+      "allLanguages": "Tutte le lingue"
+    }
   },
   "pt": {
     "title": "Azamat Alipbek | Desenvolvedor frontend júnior",
@@ -1320,7 +1352,11 @@
       "04 / Interesses",
       "05 / Planos futuros",
       "06 / Contato"
-    ]
+    ],
+    "ui": {
+      "motion": "Efeitos de movimento",
+      "allLanguages": "Todos os idiomas"
+    }
   },
   "zh": {
     "title": "Azamat Alipbek | 初级前端开发者",
@@ -1467,7 +1503,11 @@
       "04 / 兴趣",
       "05 / 未来计划",
       "06 / 联系"
-    ]
+    ],
+    "ui": {
+      "motion": "动态效果",
+      "allLanguages": "所有语言"
+    }
   },
   "ja": {
     "title": "Azamat Alipbek | ジュニアフロントエンド開発者",
@@ -1614,7 +1654,11 @@
       "04 / 興味",
       "05 / 将来の計画",
       "06 / 連絡先"
-    ]
+    ],
+    "ui": {
+      "motion": "モーション効果",
+      "allLanguages": "すべての言語"
+    }
   },
   "ko": {
     "title": "Azamat Alipbek | 주니어 프론트엔드 개발자",
@@ -1761,7 +1805,11 @@
       "04 / 관심사",
       "05 / 향후 계획",
       "06 / 연락처"
-    ]
+    ],
+    "ui": {
+      "motion": "모션 효과",
+      "allLanguages": "모든 언어"
+    }
   },
   "ar": {
     "title": "Azamat Alipbek | مطور واجهات أمامية مبتدئ",
@@ -1908,7 +1956,11 @@
       "04 / الاهتمامات",
       "05 / الخطط المستقبلية",
       "06 / التواصل"
-    ]
+    ],
+    "ui": {
+      "motion": "تأثيرات الحركة",
+      "allLanguages": "جميع اللغات"
+    }
   },
   "hi": {
     "title": "Azamat Alipbek | जूनियर फ्रंटएंड डेवलपर",
@@ -2055,7 +2107,11 @@
       "04 / रुचियाँ",
       "05 / भविष्य की योजनाएँ",
       "06 / संपर्क"
-    ]
+    ],
+    "ui": {
+      "motion": "गति प्रभाव",
+      "allLanguages": "सभी भाषाएँ"
+    }
   },
   "uz": {
     "title": "Azamat Alipbek | Junior frontend dasturchi",
@@ -2202,6 +2258,10 @@
       "04 / Qiziqishlar",
       "05 / Kelajak rejalari",
       "06 / Aloqa"
-    ]
+    ],
+    "ui": {
+      "motion": "Harakat effektlari",
+      "allLanguages": "Barcha tillar"
+    }
   }
 }
